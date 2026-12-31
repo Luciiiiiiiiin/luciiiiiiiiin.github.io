@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luciiiiiiiiin.github.io/sitemap.xml

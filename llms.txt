@@ -1,0 +1,25 @@
+# Lucien Liu
+
+> Lucien Liu, also known as Yuxuan Liu (刘雨轩), studies business analytics at MIT and works on robot learning and world models at Harvard’s Kempner Institute. His interests in physical AI include robotics, autonomous vehicles, and industrial AI for manufacturing.
+
+## Profile and education
+
+- [Personal website](https://luciiiiiiiiin.github.io/): Lucien Liu’s first-person profile, experience, and projects.
+- [Education](https://luciiiiiiiiin.github.io/#education): Lucien is pursuing a Master of Business Analytics at MIT Sloan and the MIT Operations Research Center, expected August 2027. He earned a B.A. in Mathematics with a second major in Computer Science at Washington University in St. Louis in May 2026.
+- [Campus activities](https://luciiiiiiiiin.github.io/#education): Lucien works on race car simulation with MIT Driverless and serves as vice president of the MIT Sloan Robotics Club.
+
+## Research and industry
+
+- [Research experience](https://luciiiiiiiiin.github.io/#research): Lucien works with Yilun Du at Harvard University’s Kempner Institute on robot learning and world models. From January 2025 to May 2026, he worked with Chenyang Lu at the AI for Health Institute at Washington University in St. Louis.
+- [Industrial experience](https://luciiiiiiiiin.github.io/#experience): Lucien studied backup power reliability with MIT Analytics Lab and Schneider Electric. He built a manufacturing order tracking agent at Easyland and freight monitoring tools for autonomous trucking at Bot Auto.
+
+## Projects
+
+- [Teaching a robot arm to push on slippery surfaces](https://luciiiiiiiiin.github.io/#robotic-pushing): In simulation, the success rate on slippery surfaces rose from 27% to 52%. The project used Python, MuJoCo, Soft Actor-Critic, and Hindsight Experience Replay.
+- [Robotic pushing source code](https://github.com/Luciiiiiiiiin/robust-robotic-pushing): Public GitHub repository for the robot arm project.
+- [Planning Formula 1 pit stops](https://luciiiiiiiiin.github.io/#f1-pit-stops): Lucien modeled pit stop timing and tire selection together using mixed-integer programming with Julia and Gurobi.
+
+## More about Lucien
+
+- [Beyond work](https://luciiiiiiiiin.github.io/#beyond): DJing, producing music, playing billiards, and traveling.
+- [Contact](https://luciiiiiiiiin.github.io/#contact): Email, LinkedIn, and X.
